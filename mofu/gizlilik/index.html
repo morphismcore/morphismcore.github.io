@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mofu gizlilik politikası</title>
+<script>
+  // Uygulama adresin sonuna ?dil=tr ya da ?dil=en ekler.
+  if (new URLSearchParams(location.search).get("dil") === "en") location.replace("en.html");
+</script>
+<style>
+  :root { --zemin: #fbf7f1; --yazi: #2b2420; --soluk: #6b5f57; --cizgi: #e4dacd; --vurgu: #8a5a2b; }
+  @media (prefers-color-scheme: dark) { :root { --zemin: #1d1916; --yazi: #efe7dd; --soluk: #b3a79c; --cizgi: #3a322c; --vurgu: #e0b17e; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--zemin); color: var(--yazi); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 46rem; margin: 0 auto; padding: 2rem 1rem 4rem; }
+  h1 { font-size: 1.6rem; line-height: 1.25; margin: 0 0 .25rem; }
+  h2 { font-size: 1.15rem; margin: 2.2rem 0 .5rem; padding-top: 1rem; border-top: 1px solid var(--cizgi); }
+  h3 { font-size: 1rem; margin: 1.2rem 0 .3rem; }
+  p, li { margin: .4rem 0; }
+  ul { padding-left: 1.2rem; }
+  a { color: var(--vurgu); }
+  .ust { color: var(--soluk); font-size: .95rem; display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; justify-content: space-between; }
+  .kisa { background: color-mix(in srgb, var(--vurgu) 10%, transparent); border-radius: .5rem; padding: .8rem 1rem; margin-top: 1.2rem; }
+  .kisa ul { margin: 0; }
+</style>
+</head>
+<body>
+<main>
+<h1>Mofu gizlilik politikası ve aydınlatma metni</h1>
+<div class="ust"><span>Yürürlük: 3 Aralık 2026</span><a href="en.html" lang="en" hreflang="en">English</a></div>
+
+<div class="kisa">
+<ul>
+  <li>Mofu'da hesap yok, bizim bir sunucumuz yok. Mofu'nun kaydı senin cihazlarında durur; biz göremeyiz.</li>
+  <li>Adım ve uyku bilgin saatinden çıkmaz; yalnız kendi eşli telefonuna ve şifreli Google yedeğine gider.</li>
+  <li>Reklam yalnız telefonda var. Reklamı Google gösterir; bunun için telefonun reklam kimliği Google'a gider.</li>
+  <li>Her şeyi silmek için: Ayarlar › Gizlilik › Verilerimi sil.</li>
+</ul>
+</div>
+
+<h2>1. Veri sorumlusu ve iletişim</h2>
+<p>Mofu'yu Volkan Akkurt (FFTHEG) geliştirir ve yayınlar. Bu metindeki her konu ve KVKK kapsamındaki başvuruların için: <a href="mailto:morphismcore@gmail.com">morphismcore@gmail.com</a>.</p>
+
+<h2>2. Hangi bilgi nerede durur</h2>
+<h3>Saatinde ve telefonunda</h3>
+<p>Mofu'nun kaydı (adı, rengi, evresi, kimliği, eşyaları, kurabiye ve tüy hareketleri, başarımları, anı defteri, ayarların, kurduğun hatırlatmalar) Mofu'nun kurulu olduğu cihazda saklanır. Saatte bu kayıtta son 14 günün adım ve uyku özeti de vardır. Bildirim ve izin soruları, adım iznine verdiğin cevap gibi yalnız o cihaza ait bilgiler ayrı tutulur ve hiçbir yere gönderilmez.</p>
+<h3>Saatin ile telefonun arasında</h3>
+<p>Mofu hem saatinde hem telefonunda kuruluysa aynı Mofu'nun kaydı iki cihaz arasında Google Play hizmetlerinin saat bağlantısıyla (Wearable Data Layer) eşitlenir: Bluetooth üzerinden ya da cihazlar uzaktayken Google'ın şifreli eşleme bağlantısıyla. Kayıt yalnız aynı Google hesabıyla eşlenmiş kendi cihazına, aynı uygulamaya gider; biz göremeyiz. Bu kayıtta adım ve uyku özeti de vardır. "Verilerimi sil" dediğinde silme bilgisi de bu yoldan öbür cihaza gider. Telefonunda Mofu kurulu değilse hiçbir şey gönderilmez.</p>
+<h3>Android yedeği</h3>
+<p>Android, Mofu'nun kaydını kendi Google hesabındaki yedeğe alır; saat ya da telefon değişince Mofu kaybolmaz. Yalnız kayıt dosyası yedeklenir, cihaza ait bilgiler yedeklenmez. Yedek yalnız uçtan uca şifrelenebiliyorsa (cihazında ekran kilidi varsa) buluta gider; biz bu yedeği göremeyiz. Cihazdan cihaza doğrudan aktarımda da kayıt taşınır.</p>
+<h3>Google Play Oyunlar kayıtlı oyunu (yalnız telefonda)</h3>
+<p>Telefonda Google Play Oyunlar'a giriş yaptıysan, Mofu'nun kaydı Google hesabındaki oyun kayıtlarına da yazılır. Böylece uygulamayı silip yeniden kurduğunda ya da yeni telefonda Mofu geri gelir. Bu kopyayı Google tutar, biz göremeyiz.</p>
+<ul>
+  <li><strong>Giden:</strong> Mofu'nun adı ve rengi, oyundaki ilerlemen (evre, kimlik, eşyalar, kurabiye ve tüy hareketleri, başarımlar, anı defteri) ve oyun ayarların. Play Oyunlar ayrıca kendi oyuncu kimliğini tutar.</li>
+  <li><strong>Gitmeyen:</strong> adım ve uyku özeti, kurduğun hatırlatmaların yazıları, satın alma numaraların.</li>
+</ul>
+<p>Play Oyunlar'a giriş yapmazsan bu kopya hiç oluşmaz; oyun yine oynanır.</p>
+
+<h2>3. Adım ve uyku (sağlık verisi)</h2>
+<p>Saatte Mofu seninle yürüsün, seninle uyusun diye saatin sağlık hizmetinden (Health Services) şunları okur: günlük adım sayın, uyuduğun ve uyandığın an, egzersiz yapıp yapmadığın. Nabız, konum ya da başka bir vücut ölçümü okunmaz. Bu bilgiler sağlık verisi sayıldığı için önce ekranda ne alındığını, neden ve nerede saklandığını gösterip açık rızanı isteriz; "Şimdilik hayır" dersen hiç okunmaz ve oyun yine oynanır.</p>
+<p>Bu bilgiler saatinden yalnız kendi eşli telefonuna (madde 2) ve şifreli Android yedeğine gider. Play Oyunlar kopyasına girmez, bize ya da başka birine gönderilmez. Telefonda adım sayılmaz.</p>
+<p>Rızanı geri almak için: saatte Ayarlar › Gizlilik › Adım verisini durdur. Adım okuma durur, toplanmış adım ve uyku bilgisi silinir. Kazandığın başarımlar, kurabiye ve tüy kalır.</p>
+
+<h2>4. Sesle hatırlatma kurmak</h2>
+<p>Saatte hatırlatmayı sesinle kurduğunda saatin kendi konuşma tanıma ekranı açılır; söylediğin cümle saatini yapan şirketin (Google ya da Samsung) tanıma hizmetine gider ve onların kurallarına tabidir. Mofu mikrofon izni istemez, ses kaydı tutmaz; yalnız geri dönen yazıyı hatırlatma olarak kaydeder. Hatırlatmaların cihazında, eşli telefonunda ve şifreli yedekte durur; Play Oyunlar'a gitmez.</p>
+
+<h2>5. Reklamlar (yalnız telefonda)</h2>
+<p>Telefondaki Mofu reklamlar sayesinde ücretsiz. Saatte reklam yok.</p>
+<ul>
+  <li>Reklamları Google AdMob gösterir. Bunun için telefonunun reklam kimliği, yaklaşık konum (internet adresinden), cihaz ve uygulama bilgileri ile reklamla nasıl etkileştiğin Google'a gider; bize gelmez. Google bu bilgileri kendi <a href="https://policies.google.com/technologies/partner-sites">iş ortaklarının uygulamalarındaki veri kurallarına</a> göre kullanır.</li>
+  <li>Avrupa Ekonomik Alanı, Birleşik Krallık ve Google'ın izin istediği öteki yerlerde, reklam isteğinden önce Google'ın izin formu çıkar. Kararını sonra telefonda Ayarlar › Gizlilik › Reklam izni'nden değiştirebilirsin.</li>
+  <li>Reklam kimliğini telefonunun ayarlarından sıfırlayabilir ya da silebilirsin.</li>
+  <li>Ödüllü reklamı yalnız sen istersen izlersin; ödül düğmede yazılıdır. Bunun dışında yalnız mini oyunun sonunda, odaya dönerken ve seyrek bir ara reklam çıkabilir.</li>
+  <li>Reklamlar çocuklara yönelik değildir ve en çok "G" (genel izleyici) içerik derecesiyle istenir.</li>
+  <li>Reklamsız paketi ya da Saat kilidini aldıysan reklam gelmez; reklam kitaplığı hiç çalışmaz.</li>
+</ul>
+
+<h2>6. Satın almalar</h2>
+<p>Saat kilidi ve Reklamsız paket gibi alımlarda ödemeyi Google Play alır; kart ve ödeme bilgilerin bize gelmez. Aynı alım iki kez sayılmasın diye saatte ve telefonda yalnız alımın numarası tutulur. Bu numara Mofu'nun kaydıyla eşli cihazına ve şifreli yedeğe gider; Play Oyunlar'a gitmez. Uygulamayı yeniden kurduğunda alımların Google Play'den geri yüklenir.</p>
+
+<h2>7. Bildirimler</h2>
+<p>Mofu'nun haberleri ve hatırlatmaların cihazının kendisinde hazırlanır; bir sunucudan gönderilmez. Bildirim iznini Android sorar; vermezsen oyun yine oynanır, izni sonra cihaz ayarlarından değiştirebilirsin.</p>
+
+<h2>8. Verilerini silmek</h2>
+<ul>
+  <li><strong>Ayarlar › Gizlilik › Verilerimi sil:</strong> Mofu ve bütün kayıt hem saatinden hem eşli telefonundan silinir, telefondaki Play Oyunlar kopyası da silinir. Geri alınamaz. Silinen Mofu eşitlemeyle, Play Oyunlar'dan ya da eski yedekten geri gelmez.</li>
+  <li>Silmeden sonra yalnız şunlar kalır: silinen kaydı tanımaya yarayan rastgele kimlikler (Mofu geri gelmesin diye), saatte ücretsiz denemenin başladığı an ve aldığın kalıcı haklar (Saat kilidi, Reklamsız paket; alım numarasıyla). Bunların hiçbiri seni tanımlamaz.</li>
+  <li>Google hesabındaki Android yedeği hemen silinmez; bir sonraki yedeklemede boş kayıtla değişir.</li>
+  <li>Uygulamayı kaldırmak cihazdaki kaydı siler; ama yedek ve Play Oyunlar kopyası kalır. Onları da silmek için önce "Verilerimi sil" de. Play Oyunlar kopyasını Google Play Oyunlar'ın kendi ayarlarından da silebilirsin.</li>
+  <li>Reklam için Google'ın tuttuğu bilgiler için Google'ın <a href="https://policies.google.com/privacy">gizlilik politikasına</a> bakabilirsin.</li>
+</ul>
+
+<h2>9. Çocuklar</h2>
+<p>Mofu 13 yaş ve üstü için yayınlanır; 13 yaşından küçüklere yönelik değildir. 18 yaşından küçüksen bu metni bir büyüğünle oku. Çocuk hesabındaki satın almalar ebeveyn onayından geçer.</p>
+
+<h2>10. KVKK aydınlatma metni</h2>
+<p>6698 sayılı Kişisel Verilerin Korunması Kanunu'nun 10. maddesi gereğince:</p>
+<ul>
+  <li><strong>Veri sorumlusu:</strong> Volkan Akkurt (FFTHEG), <a href="mailto:morphismcore@gmail.com">morphismcore@gmail.com</a> (madde 1).</li>
+  <li><strong>Amaç:</strong> oyunu oynatmak, Mofu'yu cihazların arasında eşitlemek ve yeniden kurulumda geri getirmek (madde 2); adım ve uykuyla oyunu senin gününe uydurmak (madde 3); sesle hatırlatma kurmak (madde 4); telefonda reklam göstermek (madde 5); alımları tanımak (madde 6).</li>
+  <li><strong>Hukuki sebep:</strong> oyunun sunulması için gerekli olması (Kanun md. 5/2-c); adım ve uyku bilgisi için açık rızan (md. 6); reklam için Google'ın izin formunun çıktığı yerlerde verdiğin izin.</li>
+  <li><strong>Toplama yöntemi:</strong> uygulamanın kendisi, saatin sağlık hizmeti ve sistemin konuşma tanıma ekranı aracılığıyla, otomatik yolla.</li>
+  <li><strong>Aktarım:</strong> biz kişisel verini kimseye aktarmayız ve göremeyiz. Reklam bilgileri (madde 5) ve Play Oyunlar kopyası (madde 2) Google'ın yurt dışındaki sunucularında işlenir; bu, Kanun md. 9 anlamında yurt dışına aktarımdır ve Google'ın hizmet koşullarıyla yapılır. Eşitleme ve Android yedeği senin kendi Google hesabında ve şifrelidir.</li>
+  <li><strong>Hakların (md. 11):</strong> verinin işlenip işlenmediğini öğrenme, işlendiyse bilgi isteme, işlenme amacını ve amaca uygun kullanılıp kullanılmadığını öğrenme, aktarıldığı üçüncü kişileri bilme, eksik ya da yanlışsa düzeltilmesini isteme, silinmesini ya da yok edilmesini isteme, bu işlemlerin aktarılan kişilere bildirilmesini isteme, yalnız otomatik sistemlerle yapılan analizin aleyhine sonucuna itiraz etme, kanuna aykırı işleme yüzünden zarara uğradıysan giderilmesini isteme. Başvurunu <a href="mailto:morphismcore@gmail.com">morphismcore@gmail.com</a> adresine yazabilirsin; en geç 30 gün içinde cevap verilir. Verilerin çoğu yalnız senin cihazlarında durduğu için silme ve görme işini çoğu zaman uygulamanın kendisinden yapabilirsin (madde 8).</li>
+</ul>
+
+<h2>11. Saklama süresi</h2>
+<p>Mofu'nun kaydı cihazlarında sen silene ya da uygulamayı kaldırana kadar durur. Play Oyunlar kopyası sen silene kadar Google hesabında durur. Android yedeğini ve reklam bilgilerini Google kendi kurallarına göre saklar.</p>
+
+<h2>12. Değişiklikler</h2>
+<p>Bu metin değişirse en üstteki yürürlük tarihi de değişir.</p>
+</main>
+</body>
+</html>
